@@ -1,0 +1,26 @@
+function gameWinners(gryffindor, slytherin) {
+    let a=0,b=0;
+  let result;
+  if(gryffindor[1] === "yes"){
+    a=150;
+  }
+  
+  if(slytherin[1] === "yes"){
+    b=150;
+  }
+  
+  b = b + slytherin[0];
+  a = a + gryffindor[0];
+  
+  if (a > b){
+    result = "Gryffindor wins!";
+  }
+  else if (a === b){
+    result = "It's a draw!";
+  }
+  else if (a < b) {
+    result = "Slytherin wins!";
+  }
+  
+  return result;
+};

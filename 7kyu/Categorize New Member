@@ -1,0 +1,18 @@
+function openOrSenior(data){
+  let output = [];
+  
+for (let i = 0; i < data.length; i++) {
+  let age = data[i][0];
+  let handicap = data[i][1];
+    
+  if (age >= 55 && (handicap > 7 && handicap<=26) ) {
+  
+    output.push("Senior");
+  } 
+  else {
+      output.push("Open");
+       }
+  }
+  
+  return output;
+}

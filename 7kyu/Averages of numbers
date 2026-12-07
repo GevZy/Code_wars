@@ -1,0 +1,22 @@
+function averages(numbers) {
+let sol=[];
+  let res=0;
+  if ( !Array.isArray(numbers) || numbers ===null ) {
+        return sol;
+    }
+  let limt = numbers.length;
+  for (n=0; n<(numbers.length); n++){
+    
+    if(limt<=1 ) {
+      break;
+    }
+    
+    
+    if (n !=(numbers.length - 1) ){
+        res =( (numbers[n]+numbers[n+1])/2);
+        sol.push(res);
+    }
+    
+  }
+  return sol ;
+}

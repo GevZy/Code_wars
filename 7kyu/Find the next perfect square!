@@ -1,0 +1,18 @@
+function findNextSquare(sq) {
+  let numq=sq;
+  // Return the next square if sq is a perfect square, -1 otherwise
+  if (Number.isInteger(Math.sqrt(sq))){
+    let res = true;
+    while (res){
+      numq = numq + 1 ;
+      if(Number.isInteger(Math.sqrt(numq))){
+          res = false;
+          break;
+      }
+    }
+    
+  }else{
+  return -1;
+}
+  return numq;
+}

@@ -10,8 +10,7 @@ function findNextSquare(sq) {
           break;
       }
     }
-    
-  }else{
+    }else{
   return -1;
 }
   return numq;

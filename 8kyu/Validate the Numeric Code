@@ -1,0 +1,11 @@
+function validateCode(code) {
+  let c = String(code);
+if (c[0]==="1"|| c[0]==="2" || c[0]==="3" ){
+  
+  return true;
+  
+}else{
+  return false;
+}
+    
+}

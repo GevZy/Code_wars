@@ -1,0 +1,8 @@
+function kangaroo(kanga1, rate1, kanga2, rate2) {
+    let result = false;
+    let jumps = (kanga2 - kanga1) / (rate1 - rate2);
+  if (Number.isInteger(jumps) && jumps > 0){
+   result = true;
+  }
+    return result;
+}

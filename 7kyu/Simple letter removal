@@ -1,0 +1,20 @@
+
+function solve(s, k) {
+    let arara = s.split("");
+    let alphabet = "abcdefghijklmnopqrstuvwxyz".split("");
+
+    for (let po = 0; po < 26; po++) {
+        for (let jo = 0; jo < arara.length; jo++) {
+
+            if (arara[jo] === alphabet[po] && k > 0) {
+                arara.splice(jo, 1);
+                jo--;
+                k--;
+            }
+
+        }
+    }
+
+    let result = arara.join("");
+    return result;
+}

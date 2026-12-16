@@ -1,0 +1,16 @@
+function span(arr, predicate) {
+  
+let index = arr.length;
+  
+  for(i=0; i<arr.length; i++){
+    if (!predicate(arr[i])){
+     index=i; 
+      break
+    }
+  }
+  
+  let first = arr.slice(0, index);
+  let seconds = arr.slice(index);
+  return [first,seconds];
+  
+}

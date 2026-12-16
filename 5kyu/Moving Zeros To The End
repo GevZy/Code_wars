@@ -1,0 +1,7 @@
+function moveZeros(arr) {
+  
+    let exceptions = arr.filter(x => x !== 0);
+    let nbrzero = arr.filter(x => x === 0);
+
+  return exceptions.concat(nbrzero);
+}

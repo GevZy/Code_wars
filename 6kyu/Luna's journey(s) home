@@ -1,0 +1,20 @@
+function run(distance, dog, human) {
+
+    if (distance === 0) 
+    {
+      return 0
+    };
+
+    let ratio = ((dog - human) / (dog + human));
+
+    let counter = 1;
+
+    distance = distance * ratio;
+
+    while (distance >= 1) {
+        counter++;
+        distance = distance  * ratio;
+    }
+
+    return counter;
+}
